@@ -1,0 +1,20 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+
+void main() {
+  testWidgets('Hello World test', (WidgetTester tester) async {
+    // Build a simple widget that displays "Hello World"
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: Center(
+            child: Text('Hello World'),
+          ),
+        ),
+      ),
+    );
+
+    // Verify that "Hello World" text is displayed
+    expect(find.text('Hello World'), findsOneWidget);
+  });
+}
